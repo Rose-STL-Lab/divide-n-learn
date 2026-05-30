@@ -20,7 +20,7 @@ We reformulate multi-objective combinatorial optimization as online bandit learn
 Requires Python 3.9+. Inside a virtual environment, install the required packages using pip:
 
 ```bash
-pip install torch numpy pyyaml scipy matplotlib pymoo pygmo
+pip install torch numpy pyyaml scipy matplotlib pymoo
 ```
 
 
