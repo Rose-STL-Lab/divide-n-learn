@@ -152,11 +152,11 @@ The script is a thin wrapper over `python benchmarking.py --config configs/ucb.y
 If you find our work useful, please cite:
 
 ```bibtex
-@article{singh2026divide,
-  title   = {Divide and Learn: Multi-Objective Combinatorial Optimization at Scale},
-  author  = {Singh, Esha and Wu, Dongxia and Yang, Chien-Yi and Rosing, Tajana and Yu, Rose and Ma, Yi-An},
-  journal = {arXiv preprint arXiv:2602.11346},
-  year    = {2026},
-  url     = {https://arxiv.org/abs/2602.11346}
+@inproceedings{singh2026divide,
+  title     = {Divide and Learn: Multi-Objective Combinatorial Optimization at Scale},
+  author    = {Esha Singh and Dongxia Wu and Chien-Yi Yang and Tajana Rosing and Rose Yu and Yian Ma},
+  booktitle = {Forty-third International Conference on Machine Learning},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=TK82ECnJzD}
 }
 ```
