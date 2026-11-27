@@ -4,7 +4,11 @@
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![ICML 2026](https://img.shields.io/badge/ICML-2026-8A2BE2.svg)](https://icml.cc/virtual/2026/poster/63830)
+[![PMLR](https://img.shields.io/badge/PMLR-v306-2E8B57.svg)](https://proceedings.mlr.press/v306/singh26h.html)
 [![arXiv](https://img.shields.io/badge/arXiv-2602.11346-b31b1b.svg)](https://arxiv.org/abs/2602.11346)
+
+[**ICML Page**](https://icml.cc/virtual/2026/poster/63830) | [**Paper (PMLR)**](https://proceedings.mlr.press/v306/singh26h.html) | [**Poster**](https://icml.cc/media/PosterPDFs/ICML%202026/63830.png) | [**arXiv**](https://arxiv.org/abs/2602.11346) | [**OpenReview**](https://openreview.net/forum?id=TK82ECnJzD)
 
 PyTorch official implementation, with benchmarks on MOCO (TSP, Knapsack, CVRP) and HW-SF datasets.
 
@@ -152,11 +156,17 @@ The script is a thin wrapper over `python benchmarking.py --config configs/ucb.y
 If you find our work useful, please cite:
 
 ```bibtex
-@inproceedings{singh2026divide,
+@InProceedings{pmlr-v306-singh26h,
   title     = {Divide and Learn: Multi-Objective Combinatorial Optimization at Scale},
-  author    = {Esha Singh and Dongxia Wu and Chien-Yi Yang and Tajana Rosing and Rose Yu and Yian Ma},
-  booktitle = {Forty-third International Conference on Machine Learning},
+  author    = {Singh, Esha and Wu, Dongxia and Yang, Chien-Yi and Rosing, Tajana and Yu, Rose and Ma, Yian},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  pages     = {113576--113675},
   year      = {2026},
-  url       = {https://openreview.net/forum?id=TK82ECnJzD}
+  volume    = {306},
+  series    = {Proceedings of Machine Learning Research},
+  month     = {06--11 Jul},
+  publisher = {PMLR},
+  pdf       = {https://raw.githubusercontent.com/mlresearch/v306/main/assets/singh26h/singh26h.pdf},
+  url       = {https://proceedings.mlr.press/v306/singh26h.html}
 }
 ```
